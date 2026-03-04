@@ -11,8 +11,8 @@
     <h2>Verificar Senha</h2>
     <br>
     <form method="POST">
-        <label>Digite sua senha:</label>
-        <input type="number" name="senha" id="senha">
+        <label id="globalLabel">Digite sua senha:</label>
+        <input type="number" name="senha" id="globalinput">
         <br><br>
         <button type="submit">Verificar
             <?php
@@ -23,6 +23,6 @@
         <?php echo "$verificar" ?>
     </form>
     <br><br>
-    <button><a href="index.php">Voltar</a></button>
+    <button id="btnVoltar"><a href="index.php">Voltar</a></button>
 </body>
 </html>

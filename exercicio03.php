@@ -7,20 +7,18 @@
 </head>
 <body>
     <?php include('funcoes.php'); ?> <!--Chamar os métodos-->
-    <h1>
-        Exercicio 03
-    </h1>
+    <h1>Exercicio 03</h1>
     <h2>Verifica se um número está dentro de 100 a 200</h2>
     <br>
     <form method="POST">
-        <label>Primeiro número: </label>
-        <input type="number" name="primeiroNumero" id="primeiroNumero">
+        <label id="globalLabel">Primeiro número: </label>
+        <input type="number" name="primeiroNumero" id="globalinput">
         <br><br>
-        <label>Segundo número: </label>
-        <input type="number" name="segundoNumero" id="segundoNumero">
+        <label id="globalLabel">Segundo número: </label>
+        <input type="number" name="segundoNumero" id="globalinput">
         <br><br>
-        <label>Número de busca: </label>
-        <input type="number" name="terceiroNumero" id="terceiroNumero">
+        <label id="globalLabel">Número de busca: </label>
+        <input type="number" name="terceiroNumero" id="globalinput">
         <br><br>
         <button type="submit">Calcular
             <?php
@@ -41,6 +39,6 @@
         ?>
     </form>
     <br><br>
-    <button><a href="index.php">Voltar</a></button>
+    <button id="btnVoltar"><a href="index.php">Voltar</a></button>
 </body>
 </html>

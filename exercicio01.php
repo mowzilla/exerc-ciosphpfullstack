@@ -8,15 +8,13 @@
 <body>
     <?php  include('funcoes.php');  ?>
     <h1>Exercício 01</h1>
-    <br>
     <h2>Receba dois números e retorne a soma deles</h2>
-    <br><br>
     <form method="POST">
-        <label>Primeiro Número: </label>
-        <input type="number" name="primeiroNumero" id="primeiroNumero"/>
+        <label id="globalLabel">Primeiro Número: </label>
+        <input type="number" name="primeiroNumero" id="globalinput"/>
         <br><br>
-        <label>Segundo Número: </label>
-        <input type="number" name="segundoNumero" id="segundoNumero"/>
+        <label id="globalLabel">Segundo Número: </label>
+        <input type="number" name="segundoNumero" id="globalinput"/>
         <br><br>
         <button type="submit">Calcular
             <?php    
@@ -70,6 +68,6 @@
         </h1>
     </form>
     <br><br>
-    <button><a href="index.php">Voltar</a></button>    
+    <button id="btnVoltar"><a href="index.php">Voltar</a></button>    
 </body>
 </html>

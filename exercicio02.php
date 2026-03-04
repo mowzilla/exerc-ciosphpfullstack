@@ -6,18 +6,23 @@
     <title>Exercício 02</title>
 </head>
 <body>
-
+    <?php include('funcoes.php'); ?>
     <h1> Exercício 02 </h1>
-    <br>
     <h2> Verifique se um ano é bissexto! </h2>
     <br>
     <form method="POST">
-        <label>Informe o ano: </label>
-        <input type="number" name="ano" id="ano"/>
+        <label id="globalLabel">Informe o ano: </label>
+        <input type="number" name="ano" id="globalinput"/>
         <br><br>
-        <button type="submit">Calcular</button>
+        <button type="submit">Calcular
+            <?php
+                $num1 = $_POST['ano'];
+                $bissexto = bissexto($num1);
+            ?>
+        </button>
+        <?php echo $bissexto; ?>
     </form>
     <br><br>
-    <button><a href="index.php">Voltar</a></button>  
+    <button id="btnVoltar"><a href="index.php">Voltar</a></button>  
 </body>
 </html>

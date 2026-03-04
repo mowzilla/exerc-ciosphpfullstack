@@ -11,8 +11,8 @@
     <h2>Escolha o número de 1 a 7 e retorna o dia da semana:</h2>
     <br>
     <form method='POST'>
-        <label>Informe um número</label>
-        <input type="number" name="numero" id="numero">
+        <label id="globalLabel">Informe um número</label>
+        <input type="number" name="numero" id="globalinput">
         <br><br>
         <button type="submit">Verificar
             <?php
@@ -23,6 +23,6 @@
         <?php echo $resultado; ?>
     </form>
     <br><br>
-    <button><a href="index.php">Voltar</a></button>
+    <button id="btnVoltar"><a href="index.php">Voltar</a></button>
 </body>
 </html>

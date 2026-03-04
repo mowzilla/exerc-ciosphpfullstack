@@ -1,5 +1,7 @@
 <?php
 
+    //1. Exercício 01
+
     function exercicio01($num1, $num2){
         return "A soma é: ".((int)$num1 + (int)$num2);
     }//fim do exercício01  
@@ -38,7 +40,7 @@
         }//fim do if
     }//fim do método
 
-    //1. Verifique se um ano é bissexto. 
+    //2. Verifique se um ano é bissexto. 
     function bissexto($num1){
         if($num1 % 4 == 0 && $num1 % 100 != 0){
             return "O ano é bissexto!";
@@ -124,7 +126,52 @@
         }
     }//fim maiorHorario
 
+    //8. Leia 5 números e calcule a média
 
+    function calcularMedia($primeiro, $segundo, $terceiro, $quarto, $quinto){
+        $media = ($primeiro + $segundo + $terceiro + $quarto + $quinto)/5;
+        return "A média dos números é $media";
+    }//fim calcularMedia
+
+    //9. Leua números até que a soma ultrapasse 100
+
+
+
+    //10. Solicite senhas aaté que uma válida seja informada.
+
+
+
+    //11. Classifique uma pessoa com base na idade: criança, jovem, adulto, idoso.
+
+    function verificarIdade($idade){
+        if($idade <18){
+            $retorno = "Criança";
+            return "Essa pessoa é uma $retorno";
+        }
+        else if($idade >= 18 && $idade <= 40){
+            $retorno = "Jovem";
+            return "Essa pessoa é $retorno";
+        }
+        else if($idade > 40 && $idade < 65){
+            $retorno = "Adulto";
+            return "Essa pessoa é $retorno";
+        }
+        else if($idade >= 65){
+            $retorno = "Idoso";
+            return "Essa pessoa é um $retorno";
+        }
+    }//fim verificarIdade
+
+    //12. Verifique se um número é par ou ímpar.
+
+    function verParImpar($num){
+        if($num % 2 == 0){
+            return "Esse número é par";
+        }
+        else{
+            return "Esse número é ímpar";
+        }
+    }// fimverParImpar
 
 
 

@@ -11,8 +11,8 @@
     <h2>Verificar se o cidadão pode votar ou não</h2>
     <br>
     <form method="POST">
-        <label>Informe sua idade:</label>
-        <input type="numer" name="idade" id="idade">
+        <label id="globalLabel">Informe sua idade:</label>
+        <input type="numer" name="idade" id="globalinput">
         <br><br>
         <button type="submit">Calcular
             <?php
@@ -25,6 +25,6 @@
         <?php echo $resultado;?>
     </h1>
     <br><br>
-    <button><a href="index.php">Voltar</a></button>
+    <button id="btnVoltar"><a href="index.php">Voltar</a></button>
 </body>
 </html>

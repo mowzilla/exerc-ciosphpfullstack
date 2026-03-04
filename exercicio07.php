@@ -11,10 +11,12 @@
     <h2>Verifica 2 horários e mostra qual o mais tarde</h2>
     <br>
     <form method="post">
-        <label>Informe o primeiro horario:</label>
-        <input type="number" name="hora" id="hora">
-        <label>Informe o segundo horario:</label>
-        <input type="number" name="hora2" id="hora">
+        <label id="globalLabel">Informe o primeiro horario:</label>
+        <input type="number" name="hora" id="globalinput">
+        <br><br>
+        <label id="globalLabel">Informe o segundo horario:</label>
+        <input type="number" name="hora2" id="globalinput">
+        <br><br>
         <button type="submit">Verificar
             <?php
                 $primeiro = $_POST['hora'];
@@ -22,7 +24,9 @@
                 $verificar = maiorHorario($primeiro, $segundo);
             ?>
         </button>
+        <?php echo $verificar; ?>
     </form>
-    
+    <br><br>
+    <button id="btnVoltar"><a href="index.php">Voltar</a></button>
 </body>
 </html>
